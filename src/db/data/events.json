@@ -1,0 +1,32 @@
+[
+  {
+    "id": "e1",
+    "title": "TechFest 2026: National Level Hackathon",
+    "titleTa": "டெக்பெஸ்ட் 2026: தேசிய அளவிலான ஹேக்கத்தான்",
+    "date": "2026-07-15",
+    "time": "09:00 AM - 05:00 PM",
+    "location": "Computing Block Seminar Hall",
+    "description": "A massive 24-hour coding challenge testing student innovation on local environment problems.",
+    "category": "Academic"
+  },
+  {
+    "id": "e2",
+    "title": "Aalapanai: Annual Cultural Carnival",
+    "titleTa": "ஆலாபனை: ஆண்டு கலாச்சார விழா",
+    "date": "2026-08-05",
+    "time": "04:00 PM - 09:30 PM",
+    "location": "Open Air Theatre (OAT)",
+    "description": "Grand annual festival featuring music, dance, theatrical performances, and celebrity guests.",
+    "category": "Cultural"
+  },
+  {
+    "id": "e3",
+    "title": "Inter-University Cricket Championship",
+    "titleTa": "பல்கலைக்கழகங்களுக்கு இடையேயான கிரிக்கெட் போட்டி",
+    "date": "2026-07-28",
+    "time": "08:00 AM - 04:00 PM",
+    "location": "University Sports Ground",
+    "description": "Welcoming 16 university teams for the annual cricket gold cup.",
+    "category": "Sports"
+  }
+]

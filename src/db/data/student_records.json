@@ -1,0 +1,125 @@
+[
+  {
+    "studentId": "S2023001",
+    "name": "Amit Sharma",
+    "program": "B.Tech Computer Science & Engineering",
+    "school": "School of Computing",
+    "semester": 6,
+    "attendance": [
+      {
+        "subject": "Software Engineering (CSE-301)",
+        "conducted": 40,
+        "attended": 36
+      },
+      {
+        "subject": "Machine Learning (CSE-302)",
+        "conducted": 45,
+        "attended": 41
+      },
+      {
+        "subject": "Compiler Design (CSE-303)",
+        "conducted": 35,
+        "attended": 28
+      },
+      {
+        "subject": "Computer Networks (CSE-304)",
+        "conducted": 42,
+        "attended": 38
+      }
+    ],
+    "internalMarks": [
+      {
+        "subject": "Software Engineering (CSE-301)",
+        "test1": 22,
+        "test2": 24,
+        "assignment": 9,
+        "total": 55
+      },
+      {
+        "subject": "Machine Learning (CSE-302)",
+        "test1": 20,
+        "test2": 20,
+        "assignment": 9,
+        "total": 49
+      },
+      {
+        "subject": "Compiler Design (CSE-303)",
+        "test1": 20,
+        "test2": 19,
+        "assignment": 8,
+        "total": 47
+      },
+      {
+        "subject": "Computer Networks (CSE-304)",
+        "test1": 23,
+        "test2": 22,
+        "assignment": 9,
+        "total": 54
+      }
+    ],
+    "timetable": [
+      {
+        "day": "Monday",
+        "slots": [
+          {
+            "time": "09:00 AM - 10:00 AM",
+            "subject": "Machine Learning",
+            "room": "C-201"
+          },
+          {
+            "time": "10:15 AM - 11:15 AM",
+            "subject": "Compiler Design",
+            "room": "C-202"
+          },
+          {
+            "time": "01:30 PM - 03:30 PM",
+            "subject": "Networks Lab",
+            "room": "Lab 3"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "slots": [
+          {
+            "time": "09:00 AM - 10:00 AM",
+            "subject": "Computer Networks",
+            "room": "C-203"
+          },
+          {
+            "time": "11:30 AM - 12:30 PM",
+            "subject": "Software Engineering",
+            "room": "C-201"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "slots": [
+          {
+            "time": "10:15 AM - 11:15 AM",
+            "subject": "Compiler Design",
+            "room": "C-202"
+          },
+          {
+            "time": "01:30 PM - 02:30 PM",
+            "subject": "Machine Learning",
+            "room": "C-201"
+          }
+        ]
+      }
+    ],
+    "fees": {
+      "total": 120000,
+      "paid": 120000,
+      "due": 0,
+      "history": [
+        {
+          "date": "2026-01-10",
+          "amount": 120000,
+          "reference": "TXN8917283921"
+        }
+      ]
+    }
+  }
+]

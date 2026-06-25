@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Admissions Open 2026: Apply online for UG, PG and PhD Programs",
+    "titleTa": "சேர்க்கை 2026: இளநிலை, முதுநிலை மற்றும் பிஎச்டி படிப்புகளுக்கு விண்ணப்பிக்கவும்",
+    "category": "Notification",
+    "content": "Vels University is now accepting applications for the 2026 academic year. Students can apply online through the unified admission portal. Scholarships are available for meritorious candidates.",
+    "contentTa": "வேல்ஸ் பல்கலைக்கழகம் 2026 கல்வி ஆண்டிற்கான விண்ணப்பங்களை வரவேற்கிறது. மாணவர்கள் ஆன்லைன் போர்டல் மூலம் விண்ணப்பிக்கலாம்.",
+    "date": "2026-06-15",
+    "isImportant": true
+  },
+  {
+    "id": "n2",
+    "title": "Vels University Ranked among Top 100 in NIRF 2025 Rankings",
+    "titleTa": "என்.ஐ.ஆர்.எஃப் தரவரிசையில் டாப் 100-இல் வேல்ஸ் பல்கலைக்கழகம்",
+    "category": "Notification",
+    "content": "We are proud to announce that Vels University has achieved outstanding placement and academic ranks in the NIRF National Rankings. We continue to strive for quality education.",
+    "contentTa": "வேல்ஸ் பல்கலைக்கழகம் தேசிய அளவில் மிகச் சிறந்த தரவரிசையை அடைந்துள்ளது என்பதை மகிழ்ச்சியுடன் தெரிவித்துக் கொள்கிறோம்.",
+    "date": "2026-06-20",
+    "isImportant": true
+  },
+  {
+    "id": "n3",
+    "title": "National Conference on Generative AI and Web Technology",
+    "titleTa": "உற்பத்தி ஏஐ மற்றும் வலைத் தொழில்நுட்பம் பற்றிய தேசிய மாநாடு",
+    "category": "Conference",
+    "content": "School of Computing presents a 2-day national conference on Emerging AI Trends. Guest speakers include industry researchers and technologists from Microsoft and Google.",
+    "contentTa": "கம்ப்யூட்டிங் பள்ளி சார்பாக வளர்ந்து வரும் ஏஐ போக்குகள் குறித்த 2 நாள் மாநாடு.",
+    "date": "2026-07-10",
+    "isImportant": false
+  },
+  {
+    "id": "n4",
+    "title": "Important: Semester Exam Registration Circular June 2026",
+    "titleTa": "முக்கிய அறிவிப்பு: செமஸ்டர் தேர்வு பதிவு ஜூன் 2026",
+    "category": "Circular",
+    "content": "All students are requested to complete their examination registration for the upcoming end-semester examinations by June 30th without fail.",
+    "contentTa": "அனைத்து மாணவர்களும் ஜூன் 30 ஆம் தேதிக்குள் தேர்வு கட்டணப் பதிவை முடிக்க வேண்டும்.",
+    "date": "2026-06-22",
+    "isImportant": true
+  }
+]

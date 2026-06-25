@@ -1,0 +1,123 @@
+[
+  {
+    "id": "p1",
+    "name": "B.Tech Computer Science & Engineering",
+    "code": "CSE-UG",
+    "level": "UG",
+    "school": "School of Computing",
+    "duration": "4 Years",
+    "description": "Advanced study of algorithms, software engineering, and systems infrastructure with AI integration.",
+    "eligibility": "12th Standard with Mathematics, Physics, and Chemistry (Min 60%)",
+    "fees": "INR 1,20,000 / Semester"
+  },
+  {
+    "id": "p2",
+    "name": "B.Tech Information Technology",
+    "code": "IT-UG",
+    "level": "UG",
+    "school": "School of Computing",
+    "duration": "4 Years",
+    "description": "Focuses on database systems, network engineering, and information system management.",
+    "eligibility": "12th Standard with Mathematics, Physics, and Chemistry (Min 55%)",
+    "fees": "INR 1,10,000 / Semester"
+  },
+  {
+    "id": "p3",
+    "name": "M.Tech Computer Science & Engineering",
+    "code": "CSE-PG",
+    "level": "PG",
+    "school": "School of Computing",
+    "duration": "2 Years",
+    "description": "Mastery of advanced computer science paradigms, cloud computing, and big data analysis.",
+    "eligibility": "B.E./B.Tech in CSE/IT or equivalent (Min 55% cgpa)",
+    "fees": "INR 90,000 / Semester"
+  },
+  {
+    "id": "p4",
+    "name": "PhD Computer Science",
+    "code": "CSE-PHD",
+    "level": "PhD",
+    "school": "School of Computing",
+    "duration": "3-5 Years",
+    "description": "Doctoral research focused on cutting-edge computer sciences, AI, machine learning, and cryptography.",
+    "eligibility": "Post graduation (M.E./M.Tech) in relevant disciplines (Min 60%)",
+    "fees": "INR 50,000 / Year"
+  },
+  {
+    "id": "p5",
+    "name": "B.Tech Electronics & Communication Engineering",
+    "code": "ECE-UG",
+    "level": "UG",
+    "school": "School of Engineering",
+    "duration": "4 Years",
+    "description": "Study of microelectronics, telecommunication systems, VLSI, and signal processing.",
+    "eligibility": "12th Standard with Mathematics, Physics, and Chemistry (Min 60%)",
+    "fees": "INR 1,00,000 / Semester"
+  },
+  {
+    "id": "p6",
+    "name": "B.Tech Mechanical Engineering",
+    "code": "ME-UG",
+    "level": "UG",
+    "school": "School of Engineering",
+    "duration": "4 Years",
+    "description": "Comprehensive design, manufacturing, and mechanics concepts with modern CAD/CAM software.",
+    "eligibility": "12th Standard with Mathematics, Physics, and Chemistry (Min 55%)",
+    "fees": "INR 90,000 / Semester"
+  },
+  {
+    "id": "p7",
+    "name": "Master of Business Administration (MBA)",
+    "code": "MBA-PG",
+    "level": "PG",
+    "school": "School of Management",
+    "duration": "2 Years",
+    "description": "Elite business degree preparing students for strategic leadership in finance, marketing, and HR.",
+    "eligibility": "Graduation in any discipline with CAT/MAT/TANCET scores (Min 50%)",
+    "fees": "INR 1,50,000 / Semester"
+  },
+  {
+    "id": "p8",
+    "name": "Bachelor of Business Administration (BBA)",
+    "code": "BBA-UG",
+    "level": "UG",
+    "school": "School of Management",
+    "duration": "3 Years",
+    "description": "Foundational course in management principles, marketing, business accounting, and entrepreneurship.",
+    "eligibility": "12th Standard in any stream (Min 50%)",
+    "fees": "INR 60,000 / Semester"
+  },
+  {
+    "id": "p9",
+    "name": "B.A. LL.B. (Hons.)",
+    "code": "LAW-UG5",
+    "level": "UG",
+    "school": "School of Law",
+    "duration": "5 Years Integrated",
+    "description": "Dual integrated degree of Bachelor of Arts and Bachelor of Laws focusing on constitutional, civil, and criminal law.",
+    "eligibility": "12th Standard (Min 45%), CLAT or VELS Entrance Exam (VEE) scores",
+    "fees": "INR 1,10,000 / Semester"
+  },
+  {
+    "id": "p10",
+    "name": "Bachelor of Pharmacy (B.Pharm)",
+    "code": "PHARM-UG",
+    "level": "UG",
+    "school": "School of Pharmacy",
+    "duration": "4 Years",
+    "description": "Professional study of pharmaceutical chemistry, pharmacology, pharmacognosy, and clinical practices.",
+    "eligibility": "12th Standard with Physics, Chemistry, Biology/Mathematics (Min 50%)",
+    "fees": "INR 85,000 / Semester"
+  },
+  {
+    "id": "p11",
+    "name": "B.Sc. Aviation",
+    "code": "AV-UG",
+    "level": "UG",
+    "school": "School of Aviation",
+    "duration": "3 Years",
+    "description": "Academic course combined with practical flight training and aviation safety standards.",
+    "eligibility": "12th Standard with Physics and Mathematics (Min 50%)",
+    "fees": "INR 1,20,000 / Semester"
+  }
+]

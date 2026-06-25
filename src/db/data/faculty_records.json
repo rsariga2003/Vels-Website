@@ -1,0 +1,32 @@
+[
+  {
+    "facultyId": "F1001",
+    "name": "Dr. Rajesh Kumar",
+    "designation": "Professor & Head",
+    "school": "School of Computing",
+    "coursesTaught": [
+      {
+        "code": "CSE-302",
+        "name": "Machine Learning",
+        "studentsCount": 65
+      },
+      {
+        "code": "CSE-501",
+        "name": "Advanced Algorithms",
+        "studentsCount": 22
+      }
+    ],
+    "publications": [
+      {
+        "title": "Optimized Neural Networks in Edge Computing Environments",
+        "journal": "IEEE Transactions on Computers",
+        "year": 2024
+      },
+      {
+        "title": "Secure Cryptographic Protocol for IoT Smart Grid Networks",
+        "journal": "Springer Journal of Cyber Security",
+        "year": 2025
+      }
+    ]
+  }
+]
