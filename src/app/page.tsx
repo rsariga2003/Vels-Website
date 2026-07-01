@@ -121,7 +121,7 @@ export default function HomePage() {
                     className="absolute inset-0 bg-cover bg-center transition-transform duration-[4000ms] group-hover:scale-110" 
                     style={{ backgroundImage: `url('${school.image}')` }}
                   ></div>
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent z-0"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/85 to-black/60 md:from-black md:via-black/80 md:to-black/40 z-0"></div>
 
                   <div className="z-10 flex flex-col gap-2">
                     <div className="text-vels-gold shrink-0 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 w-fit">

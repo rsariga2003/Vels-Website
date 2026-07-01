@@ -53,46 +53,55 @@ const HeroBanner: React.FC = () => {
 
   const campusCards = [
     {
+      href: "/",
+      bgImage: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=600",
+      iconColor: "text-blue-300",
+      icon: <Sparkles size={16} className="animate-spin [animation-duration:3s]" />,
+      title: "Vels - Pallavaram",
+      rotatedTitle: "VELS - PALLAVARAM",
+      subtitle: "Engineering & Pharmaceuticals"
+    },
+    {
       href: "/arts-campus",
-      bgColor: "bg-[#0b1530]",
-      iconColor: "bg-purple-600/30 text-purple-300 border-purple-500/20 group-hover/card:bg-purple-950/45 group-hover/card:text-purple-400 group-hover/card:border-purple-500/40",
-      btnColor: "bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue shadow-[0_4px_0_#b45309] group-hover/card:from-vels-blue group-hover/card:to-vels-navy group-hover/card:text-white group-hover/card:shadow-[0_4px_0_#060c1f]",
-      icon: <Palette size={20} className="animate-[spin_6s_linear_infinite]" />,
-      title: "Arts & Science Campus",
-      subtitle: "Arts, Commerce, Media & Design (Thiruvanmiyur)"
+      bgImage: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=600",
+      iconColor: "text-purple-300",
+      icon: <Palette size={16} className="animate-spin [animation-duration:3s]" />,
+      title: "Vels - Thiruvanmiyur",
+      rotatedTitle: "VELS - THIRUVANMIYUR",
+      subtitle: "Arts, Commerce, Media & Design"
     },
     {
       href: "/dental-campus",
-      bgColor: "bg-[#0b1530]",
-      iconColor: "bg-teal-600/30 text-teal-300 border-teal-500/20 group-hover/card:bg-teal-950/45 group-hover/card:text-teal-400 group-hover/card:border-teal-500/40",
-      btnColor: "bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue shadow-[0_4px_0_#b45309] group-hover/card:from-vels-blue group-hover/card:to-vels-navy group-hover/card:text-white group-hover/card:shadow-[0_4px_0_#060c1f]",
-      icon: <HeartPulse size={20} className="animate-[spin_6s_linear_infinite]" />,
-      title: "Dental & Nursing Campus",
-      subtitle: "Dental, Nursing & Clinical (Thalambur)"
+      bgImage: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=600",
+      iconColor: "text-teal-300",
+      icon: <HeartPulse size={16} className="animate-spin [animation-duration:3s]" />,
+      title: "Vels - Thalambur",
+      rotatedTitle: "VELS - THALAMBUR",
+      subtitle: "Dental, Nursing & Clinical"
     },
     {
       href: "/nandanam-campus",
-      bgColor: "bg-[#0b1530]",
-      iconColor: "bg-vels-gold/20 text-vels-gold border-vels-gold/30 group-hover/card:bg-amber-950/45 group-hover/card:text-amber-400 group-hover/card:border-amber-500/40",
-      btnColor: "bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue shadow-[0_4px_0_#b45309] group-hover/card:from-vels-blue group-hover/card:to-vels-navy group-hover/card:text-white group-hover/card:shadow-[0_4px_0_#060c1f]",
-      icon: <Building2 size={20} className="animate-[spin_6s_linear_infinite]" />,
-      title: "Nandanam Central Campus",
-      subtitle: "Admissions & Services Cell (Mount Road)"
+      bgImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600",
+      iconColor: "text-amber-300",
+      icon: <Building2 size={16} className="animate-spin [animation-duration:3s]" />,
+      title: "Vels - Nandanam",
+      rotatedTitle: "VELS - NANDANAM",
+      subtitle: "Admissions & Services (Mount Road)"
     },
     {
       href: "/medical-campus",
-      bgColor: "bg-[#0b1530]",
-      iconColor: "bg-emerald-600/30 text-emerald-300 border-emerald-500/20 group-hover/card:bg-emerald-950/45 group-hover/card:text-emerald-400 group-hover/card:border-emerald-500/40",
-      btnColor: "bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue shadow-[0_4px_0_#b45309] group-hover/card:from-vels-blue group-hover/card:to-vels-navy group-hover/card:text-white group-hover/card:shadow-[0_4px_0_#060c1f]",
-      icon: <Hospital size={20} className="animate-[spin_6s_linear_infinite]" />,
-      title: "Medical College & Hospital",
-      subtitle: "Medical & Teaching Hospital (Manjankaranai)"
+      bgImage: "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?q=80&w=600",
+      iconColor: "text-emerald-300",
+      icon: <Hospital size={16} className="animate-spin [animation-duration:3s]" />,
+      title: "Vels - Manjankaranai",
+      rotatedTitle: "VELS - MANJANKARANAI",
+      subtitle: "Medical & Teaching Hospital"
     }
   ];
 
   return (
     <>
-      <section className="relative min-h-[85vh] text-white overflow-hidden py-24 md:py-32 flex items-center justify-center">
+      <section className="relative min-h-[85vh] text-white overflow-hidden py-16 md:py-20 flex items-center justify-center">
         {/* Background Image (VELS Graduation Academics) */}
         <div 
           className="absolute inset-0 bg-cover bg-[center_75%] transition-transform duration-[20000ms] scale-102 hover:scale-108"
@@ -101,18 +110,18 @@ const HeroBanner: React.FC = () => {
         
         {/* Dark Blue Overlay Layers */}
         <div className="absolute inset-0 bg-gradient-to-tr from-[#060C1F]/98 via-[#0A183C]/95 to-[#1E3A8A]/80 z-0"></div>
-        <div className="absolute inset-0 bg-black/45 z-0"></div>
+        <div className="absolute inset-0 bg-black/80 md:bg-black/70 z-0"></div>
         
         {/* Decorative Floating Blur Circles */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-vels-gold/10 rounded-full blur-3xl -mr-32 -mt-32 animate-float-slow pointer-events-none"></div>
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-vels-blue/20 rounded-full blur-3xl -ml-20 -mb-20 animate-float pointer-events-none"></div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="relative w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 z-10 pt-2">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center h-full">
             
-            {/* Main content */}
+            {/* Main content (Left Side) */}
             <motion.div 
-              className="lg:col-span-7 flex flex-col items-start gap-6"
+              className="lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left gap-6 mb-8 lg:mb-0"
               variants={containerVariants}
               initial="hidden"
               animate="visible"
@@ -127,7 +136,7 @@ const HeroBanner: React.FC = () => {
               
               <motion.h1 
                 variants={itemVariants}
-                className="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight font-serif text-white max-w-2xl"
+                className="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold leading-tight tracking-tight font-serif text-white max-w-2xl"
               >
                 Shaping Global Leaders <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-vels-gold via-yellow-400 to-amber-500">
@@ -137,18 +146,18 @@ const HeroBanner: React.FC = () => {
 
               <motion.p 
                 variants={itemVariants}
-                className="text-white/75 text-sm md:text-base leading-relaxed max-w-xl"
+                className="text-white/75 text-sm lg:text-sm xl:text-base leading-relaxed max-w-xl"
               >
                 Vels University combines cutting-edge curriculum, mandatory industry training, and global university partnerships to deliver premium professional outcomes for students worldwide.
               </motion.p>
 
               <motion.div 
                 variants={itemVariants}
-                className="flex flex-wrap gap-4 mt-2"
+                className="flex flex-wrap justify-center lg:justify-start gap-4 mt-2"
               >
                 <Link 
                   href="/admissions" 
-                  className="bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue hover:shadow-[0_0_20px_rgba(245,158,11,0.4)] font-extrabold px-7 py-4 rounded-2xl text-xs transition-all active:scale-95 flex items-center gap-2 shadow-lg"
+                  className="bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue hover:shadow-[0_0_20px_rgba(245,158,11,0.4)] font-extrabold px-6 py-3.5 rounded-2xl text-xs transition-all active:scale-95 flex items-center gap-2 shadow-lg"
                 >
                   <span>{t("applyNow")}</span>
                   <ArrowRight size={14} />
@@ -156,14 +165,14 @@ const HeroBanner: React.FC = () => {
                 
                 <Link 
                   href="/admissions#program-finder" 
-                  className="bg-white/5 hover:bg-white/10 border border-white/10 font-bold px-7 py-4 rounded-2xl text-xs transition-all flex items-center gap-2 backdrop-blur-sm"
+                  className="bg-white/5 hover:bg-white/10 border border-white/10 font-bold px-6 py-3.5 rounded-2xl text-xs transition-all flex items-center gap-2 backdrop-blur-sm"
                 >
                   <span>{t("explorePrograms")}</span>
                 </Link>
 
                 <button 
                   onClick={() => setTourOpen(true)}
-                  className="bg-red-700/20 hover:bg-red-700/30 border border-red-500/30 text-white font-bold px-7 py-4 rounded-2xl text-xs transition-all flex items-center gap-2 backdrop-blur-sm"
+                  className="bg-red-700/20 hover:bg-red-700/30 border border-red-500/30 text-white font-bold px-6 py-3.5 rounded-2xl text-xs transition-all flex items-center gap-2 backdrop-blur-sm"
                 >
                   <Compass size={14} className="text-red-400" />
                   <span>{t("virtualTour")}</span>
@@ -171,14 +180,14 @@ const HeroBanner: React.FC = () => {
               </motion.div>
             </motion.div>
 
-            {/* Fixed Vertical Campuses Stack on the Right (with Thicker Premium Neon Edge-Glow borders) */}
+            {/* 5 Campuses Stack on the Right (One by One) */}
             <motion.div 
-              className="lg:col-span-5 flex flex-col gap-4 w-full"
+              className="lg:col-span-6 flex flex-col gap-3 w-full lg:max-w-[480px] lg:mx-auto lg:pr-8"
               variants={containerVariants}
               initial="hidden"
               animate="visible"
             >
-              <motion.div variants={cardVariants} className="border-b border-white/10 pb-3 mb-1">
+              <motion.div variants={cardVariants} className="border-b border-white/10 pb-2 mb-2">
                 <span className="text-vels-gold text-xs font-extrabold uppercase tracking-widest block">
                   Explore Our Campuses
                 </span>
@@ -187,47 +196,53 @@ const HeroBanner: React.FC = () => {
                 </p>
               </motion.div>
 
-              {campusCards.map((card, i) => (
-                <motion.div 
-                  key={i}
-                  variants={cardVariants}
-                  whileHover={{ scale: 1.03, rotateY: 8, rotateX: -3, z: 20 }}
-                  style={{ transformStyle: "preserve-3d" }}
-                >
-                  {/* Glowing border container with 3px thick padding */}
-                  <div className="relative p-[3px] overflow-hidden rounded-2xl group/glow w-full shadow-lg">
-                    {/* Soft gold/white rotating conic gradient light */}
-                    <div 
-                      className="absolute inset-[-150%] bg-[conic-gradient(from_0deg,transparent_75%,#F59E0B_90%,#ffffff_100%)] animate-[spin_4s_linear_infinite] opacity-60 group-hover/glow:opacity-100 transition-opacity duration-300 pointer-events-none"
-                      style={{ transformOrigin: 'center center' }}
-                    ></div>
+              <div className="flex flex-col gap-3 w-full">
+                {campusCards.map((card, i) => (
+                  <motion.div 
+                    key={i}
+                    className="w-full"
+                    variants={cardVariants}
+                    whileHover={{ scale: 1.02, x: 5, z: 10 }}
+                    style={{ transformStyle: "preserve-3d" }}
+                  >
+                    {/* Glowing border container */}
+                    <div className="relative p-[2px] overflow-hidden rounded-2xl group/glow w-full shadow-lg">
+                      {/* Soft gold/white rotating conic gradient light */}
+                      <div 
+                        className="absolute inset-[-150%] bg-[conic-gradient(from_0deg,transparent_75%,#F59E0B_90%,#ffffff_100%)] animate-[spin_4s_linear_infinite] opacity-60 group-hover/glow:opacity-100 transition-opacity duration-300 pointer-events-none"
+                        style={{ transformOrigin: 'center center' }}
+                      ></div>
 
-                    <Link 
-                      href={card.href} 
-                      className={`relative h-20 rounded-2xl flex items-center justify-between p-4 z-10 transition-all duration-500 w-full group/card bg-[#0b1530] hover:bg-[#11204a] text-white`}
-                    >
-                      <div className="flex items-center gap-4 z-10 relative">
-                        <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 border group-hover/card:scale-110 transition-all duration-300 ${card.iconColor}`}>
-                          {card.icon}
+                      <Link 
+                        href={card.href}
+                        className={`relative rounded-2xl flex flex-row items-center justify-between p-4 z-10 transition-all duration-500 w-full group/card bg-[#0b1530] hover:bg-[#11204a] text-white cursor-pointer`}
+                      >
+                        <div className="flex flex-row items-center gap-4">
+                          <div className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 border group-hover/card:scale-110 transition-all duration-300 ${card.iconColor} bg-white/5 border-white/10`}>
+                            {card.icon}
+                          </div>
+                          <div className="flex flex-col text-left">
+                            <h4 className="font-black text-sm md:text-base text-white group-hover/card:text-vels-gold uppercase tracking-wider leading-tight transition-colors duration-300 mb-1">
+                              {card.title}
+                            </h4>
+                            <p className="text-[10px] md:text-xs text-white/60 group-hover/card:text-white/90 leading-snug font-semibold transition-colors duration-300 line-clamp-1">
+                              {card.subtitle}
+                            </p>
+                          </div>
                         </div>
-                        <div>
-                          <h4 className="font-bold text-xs text-white group-hover/card:text-vels-gold uppercase tracking-wider leading-none transition-colors duration-300">
-                            {card.title}
-                          </h4>
-                          <p className="text-[9px] text-white/50 group-hover/card:text-white/80 mt-1.5 leading-none font-medium transition-colors duration-300">
-                            {card.subtitle}
-                          </p>
+                        
+                        {/* Blinking 3D Button */}
+                        <div className={`z-20 ml-4 relative px-4 py-2 rounded-xl text-[10px] md:text-xs font-black uppercase tracking-wider active:shadow-none hover:translate-y-[1px] active:translate-y-[2px] transition-all shrink-0 animate-[pulse_1.2s_infinite] bg-gradient-to-r from-vels-gold to-yellow-500 text-vels-blue shadow-[0_3px_0_#b45309] group-hover/card:from-vels-blue group-hover/card:to-vels-navy group-hover/card:text-white group-hover/card:shadow-[0_3px_0_#060c1f] hidden sm:block pointer-events-none`}>
+                          Explore
                         </div>
-                      </div>
-                      
-                      {/* Blinking 3D Button */}
-                      <div className={`z-10 relative px-3 py-1.5 rounded-xl text-[9px] font-black uppercase tracking-wider active:shadow-none hover:translate-y-[2px] active:translate-y-[4px] transition-all shrink-0 animate-[pulse_1.2s_infinite] ${card.btnColor}`}>
-                        Explore
-                      </div>
-                    </Link>
-                  </div>
-                </motion.div>
-              ))}
+                        <div className="sm:hidden text-vels-gold z-20 p-2 pointer-events-none">
+                          <ArrowRight size={16} />
+                        </div>
+                      </Link>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
             </motion.div>
           </div>
         </div>
