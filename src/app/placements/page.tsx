@@ -31,7 +31,7 @@ export default function PlacementsPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map((stat, i) => (
-            <div key={i} className="bg-white border border-vels-blue/10 p-6 rounded-2xl flex items-start gap-4 shadow-sm hover:shadow-md transition-shadow">
+            <div key={i} className="bg-white border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] p-6 rounded-2xl flex items-start gap-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
               <div className="w-12 h-12 rounded-xl bg-vels-blue/5 flex items-center justify-center shrink-0">
                 {stat.icon}
               </div>
@@ -50,7 +50,7 @@ export default function PlacementsPage() {
         {/* Placement Training Programs (CDC) */}
         <div className="lg:col-span-2 flex flex-col gap-8">
           
-          <div className="bg-white p-6 md:p-8 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 md:p-8 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h2 className="text-2xl font-bold text-vels-blue font-serif mb-4 flex items-center gap-2">
               <Briefcase className="text-vels-gold" size={24} />
               Career Development Cell (CDC)
@@ -80,7 +80,7 @@ export default function PlacementsPage() {
         {/* Top Recruiters & Placement Partners */}
         <div className="lg:col-span-1 flex flex-col gap-6">
           
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-blue mb-4 flex items-center gap-1.5 border-b pb-2">
               <Users size={18} className="text-vels-gold" />
               Recruiter Partnerships
@@ -96,7 +96,7 @@ export default function PlacementsPage() {
                 { name: "Cognizant Technology", role: "GenC Developer, Analyst", package: "INR 4.0 - 8.0 LPA" },
                 { name: "Infosys Limited", role: "System Engineer, Power Programmer", package: "INR 3.6 - 9.5 LPA" }
               ].map((partner, index) => (
-                <div key={index} className="p-3 bg-vels-light/30 border border-vels-blue/5 rounded-xl text-xs">
+                <div key={index} className="p-3 bg-vels-light/30 border-2 border-b-4 border-r-4 border-vels-blue/40 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] rounded-xl text-xs transition-all duration-300 hover:-translate-y-0.5 hover:shadow-none">
                   <p className="font-bold text-vels-blue">{partner.name}</p>
                   <p className="text-[10px] text-vels-slate mt-0.5">Role: {partner.role}</p>
                   <p className="text-[9px] font-bold text-vels-gold mt-1">Salary: {partner.package}</p>

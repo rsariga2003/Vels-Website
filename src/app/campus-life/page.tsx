@@ -42,7 +42,7 @@ export default function CampusLifePage() {
         {/* Main Services */}
         <div className="lg:col-span-2 flex flex-col gap-6">
           {sections.map((sect, i) => (
-            <div key={i} className="bg-white p-6 rounded-2xl border border-vels-blue/10 shadow-sm flex gap-4">
+            <div key={i} className="bg-white p-6 rounded-2xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm flex gap-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
               <div className="w-10 h-10 rounded-xl bg-vels-blue/5 flex items-center justify-center shrink-0">
                 {sect.icon}
               </div>
@@ -58,7 +58,7 @@ export default function CampusLifePage() {
         <div className="lg:col-span-1 flex flex-col gap-6">
           
           {/* Student Clubs Card */}
-          <div className="bg-vels-blue text-white p-6 rounded-3xl border border-vels-gold/20">
+          <div className="bg-vels-blue text-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-gold/70 hover:border-vels-blue hover:shadow-[6px_6px_0_0_#0F172A] transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-gold mb-4 border-b border-white/10 pb-2">Student Clubs</h3>
             <ul className="space-y-3 text-xs text-white/80">
               <li>

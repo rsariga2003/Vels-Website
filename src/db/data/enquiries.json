@@ -8,5 +8,45 @@
     "message": "dfdueihihifhjsje",
     "status": "Closed",
     "createdAt": "2026-06-25T07:59:26.530Z"
+  },
+  {
+    "id": "enq_1782817104078sbu",
+    "name": "sariga",
+    "email": "sariga@gmail.com",
+    "phone": "7810290458",
+    "programOfInterest": "B.Sc Computer Science",
+    "message": "sfdhgmjh,m",
+    "status": "New",
+    "createdAt": "2026-06-30T10:58:24.078Z"
+  },
+  {
+    "id": "enq_1782817288160vbl",
+    "name": "sariga",
+    "email": "dsgfdhgk@gmail.com",
+    "phone": "7810290458",
+    "programOfInterest": "MDS Orthodontics & Dentofacial Orthopaedics",
+    "message": "xbfgnhm",
+    "status": "New",
+    "createdAt": "2026-06-30T11:01:28.160Z"
+  },
+  {
+    "id": "enq_1782817358281e7s",
+    "name": "sariga",
+    "email": "sariga@gmail.com",
+    "phone": "7810290458",
+    "programOfInterest": "Scholarships Helpdesk",
+    "message": "sfdg",
+    "status": "New",
+    "createdAt": "2026-06-30T11:02:38.281Z"
+  },
+  {
+    "id": "enq_1782817465426gpn",
+    "name": "sariga",
+    "email": "sariga@gmail.com",
+    "phone": "7810290458",
+    "programOfInterest": "MS General Surgery",
+    "message": "gnh",
+    "status": "New",
+    "createdAt": "2026-06-30T11:04:25.426Z"
   }
 ]

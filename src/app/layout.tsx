@@ -5,6 +5,8 @@ import Footer from "@/components/public/Footer";
 import Chatbot from "@/components/ai/Chatbot";
 import "@/app/globals.css";
 
+import CustomCursor from "@/components/public/CustomCursor";
+
 export const metadata: Metadata = {
   title: "Vels University | Premium Private University in Chennai, India",
   description: "Experience world-class education at Vels University (VISTAS) Chennai. NAAC accredited, NIRF ranked. Admissions open 2026 for B.Tech, MBA, Law, Aviation, and Pharmacy.",
@@ -26,6 +28,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className="antialiased min-h-screen flex flex-col bg-[#F7FAFC] text-[#0A2540]">
         <LanguageProvider>
+          <CustomCursor />
           <Navbar />
           <main className="flex-grow">{children}</main>
           <Footer />

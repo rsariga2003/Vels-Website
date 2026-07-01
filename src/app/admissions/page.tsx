@@ -123,7 +123,7 @@ export default function AdmissionsPage() {
         {/* Left Side: Program Finder */}
         <div className="lg:col-span-2 flex flex-col gap-8">
           
-          <div id="program-finder" className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div id="program-finder" className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h2 className="text-2xl font-bold text-vels-blue font-serif mb-4 flex items-center gap-2">
               <BookOpen className="text-vels-gold" size={24} />
               Interactive Program Finder
@@ -141,7 +141,7 @@ export default function AdmissionsPage() {
                   placeholder="Search by program name..."
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
-                  className="w-full text-xs border border-vels-blue/15 rounded-xl pl-9 pr-4 py-2.5 focus:outline-none focus:border-vels-gold"
+                  className="w-full text-xs border border-vels-blue/40 rounded-xl pl-9 pr-4 py-2.5 focus:outline-none focus:border-vels-gold"
                 />
                 <Search className="absolute left-3 top-3 text-vels-slate" size={14} />
               </div>
@@ -151,7 +151,7 @@ export default function AdmissionsPage() {
                 <select 
                   value={level} 
                   onChange={(e) => setLevel(e.target.value)}
-                  className="w-full text-xs border border-vels-blue/15 rounded-xl px-3 py-2.5 focus:outline-none focus:border-vels-gold"
+                  className="w-full text-xs border border-vels-blue/40 rounded-xl px-3 py-2.5 focus:outline-none focus:border-vels-gold"
                 >
                   <option value="All">All Study Levels</option>
                   <option value="UG">Undergraduate (UG)</option>
@@ -166,7 +166,7 @@ export default function AdmissionsPage() {
                 <select 
                   value={school} 
                   onChange={(e) => setSchool(e.target.value)}
-                  className="w-full text-xs border border-vels-blue/15 rounded-xl px-3 py-2.5 focus:outline-none focus:border-vels-gold"
+                  className="w-full text-xs border border-vels-blue/40 rounded-xl px-3 py-2.5 focus:outline-none focus:border-vels-gold"
                 >
                   <option value="All">All Schools</option>
                   {uniqueSchools.map(s => (
@@ -182,7 +182,7 @@ export default function AdmissionsPage() {
             ) : filteredPrograms.length > 0 ? (
               <div className="grid grid-cols-1 gap-4">
                 {filteredPrograms.map((p) => (
-                  <div key={p.id} className="border border-vels-blue/10 p-5 rounded-2xl hover:border-vels-gold hover:shadow-sm transition-all bg-vels-light/30">
+                  <div key={p.id} className="border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] p-5 rounded-2xl bg-vels-light/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
                     <div className="flex justify-between items-start flex-wrap gap-2">
                       <div>
                         <span className="text-[9px] bg-vels-blue text-vels-gold font-bold px-2 py-0.5 rounded uppercase tracking-wider">
@@ -200,7 +200,7 @@ export default function AdmissionsPage() {
                       {p.description}
                     </p>
 
-                    <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs bg-white p-3 rounded-xl border border-vels-blue/5">
+                    <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs bg-white p-3 rounded-xl border-2 border-b-4 border-r-4 border-vels-blue/40 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B]">
                       <div className="flex gap-2 items-center text-vels-blue">
                         <Clock size={14} className="text-vels-gold shrink-0" />
                         <span><strong>Duration:</strong> {p.duration}</span>
@@ -226,7 +226,7 @@ export default function AdmissionsPage() {
         <div className="lg:col-span-1 flex flex-col gap-6">
           
           {/* Enquiry Form */}
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-blue mb-4 flex items-center gap-1.5 border-b pb-2">
               <Send size={18} className="text-vels-gold" />
               Admission Enquiry Form
@@ -252,7 +252,7 @@ export default function AdmissionsPage() {
                     required
                     value={enqForm.name}
                     onChange={(e) => setEnqForm({...enqForm, name: e.target.value})}
-                    className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
+                    className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-2">
@@ -263,7 +263,7 @@ export default function AdmissionsPage() {
                       required
                       value={enqForm.email}
                       onChange={(e) => setEnqForm({...enqForm, email: e.target.value})}
-                      className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
+                      className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
                     />
                   </div>
                   <div>
@@ -281,7 +281,7 @@ export default function AdmissionsPage() {
                           setEnqForm({...enqForm, phone: val});
                         }
                       }}
-                      className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
+                      className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
                     />
                   </div>
                 </div>
@@ -291,7 +291,7 @@ export default function AdmissionsPage() {
                     required
                     value={enqForm.programOfInterest}
                     onChange={(e) => setEnqForm({...enqForm, programOfInterest: e.target.value})}
-                    className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold bg-white"
+                    className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold bg-white"
                   >
                     <option value="">Select a Program</option>
                     {programs.map((p) => (
@@ -307,7 +307,7 @@ export default function AdmissionsPage() {
                     rows={3}
                     value={enqForm.message}
                     onChange={(e) => setEnqForm({...enqForm, message: e.target.value})}
-                    className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold resize-none"
+                    className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold resize-none"
                   ></textarea>
                 </div>
                 <button 
@@ -322,7 +322,7 @@ export default function AdmissionsPage() {
           </div>
 
           {/* Application Tracking */}
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-blue mb-4 flex items-center gap-1.5 border-b pb-2">
               <BadgeDollarSign size={18} className="text-vels-gold" />
               Application Tracker
@@ -337,7 +337,7 @@ export default function AdmissionsPage() {
                 required
                 value={trackEmail}
                 onChange={(e) => setTrackEmail(e.target.value)}
-                className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
+                className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2 focus:outline-none focus:border-vels-gold"
               />
               <button 
                 type="submit"
@@ -357,7 +357,7 @@ export default function AdmissionsPage() {
                 {trackResults.length > 0 ? (
                   <div className="flex flex-col gap-3">
                     {trackResults.map((app) => (
-                      <div key={app.id} className="p-3 bg-vels-blue/5 rounded-xl border border-vels-blue/10 flex justify-between items-center">
+                      <div key={app.id} className="p-3 bg-vels-blue/5 rounded-xl border-2 border-b-4 border-r-4 border-vels-blue/40 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] flex justify-between items-center">
                         <div>
                           <p className="text-xs font-bold text-vels-blue">{app.studentName}</p>
                           <p className="text-[10px] text-vels-slate mt-0.5">Reference ID: {app.id}</p>

@@ -80,7 +80,7 @@ export default function ExamsPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8">
         
         {/* Left Side: Hall Ticket Generator */}
-        <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm print:border-none print:shadow-none print:p-0">
+        <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none print:border-none print:shadow-none print:p-0">
           <h2 className="text-2xl font-bold text-vels-blue font-serif mb-4 flex items-center gap-2 print:hidden">
             <FileText className="text-vels-gold" size={24} />
             Hall Ticket Download
@@ -96,7 +96,7 @@ export default function ExamsPage() {
               required
               value={htRegNo}
               onChange={(e) => setHtRegNo(e.target.value)}
-              className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2.5 focus:outline-none focus:border-vels-gold"
+              className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2.5 focus:outline-none focus:border-vels-gold"
             />
             <button 
               type="submit"
@@ -114,7 +114,7 @@ export default function ExamsPage() {
           )}
 
           {hallTicket && (
-            <div className="bg-vels-light/40 border border-vels-blue/15 p-6 rounded-2xl relative mt-4">
+            <div className="bg-vels-light/40 border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] p-6 rounded-2xl relative mt-4">
               <div className="flex justify-between items-start border-b border-vels-blue/10 pb-4 mb-4">
                 <div>
                   <h3 className="text-md font-extrabold text-vels-blue uppercase">VELS UNIVERSITY</h3>
@@ -152,7 +152,7 @@ export default function ExamsPage() {
                 <h4 className="text-[10px] font-bold uppercase tracking-wider text-vels-gold mb-3 border-b border-vels-blue/5 pb-1">Exam Schedules</h4>
                 <div className="flex flex-col gap-2.5">
                   {hallTicket.exams.map((ex: any, idx: number) => (
-                    <div key={idx} className="flex justify-between items-center bg-white p-3 rounded-lg border border-vels-blue/5 text-[11px]">
+                    <div key={idx} className="flex justify-between items-center bg-white p-3 rounded-lg border-2 border-b-4 border-r-4 border-vels-blue/40 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] text-[11px] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-none">
                       <div>
                         <span className="font-bold text-vels-blue">{ex.code} - {ex.subject}</span>
                         <p className="text-[9px] text-vels-slate mt-0.5">Session: {ex.session}</p>
@@ -167,7 +167,7 @@ export default function ExamsPage() {
         </div>
 
         {/* Right Side: Results Checker */}
-        <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm print:hidden">
+        <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none print:hidden">
           <h2 className="text-2xl font-bold text-vels-blue font-serif mb-4 flex items-center gap-2">
             <Award className="text-vels-gold" size={24} />
             Academic Results Portal
@@ -183,7 +183,7 @@ export default function ExamsPage() {
               required
               value={resRegNo}
               onChange={(e) => setResRegNo(e.target.value)}
-              className="w-full text-xs border border-vels-blue/15 rounded-lg px-3 py-2.5 focus:outline-none focus:border-vels-gold"
+              className="w-full text-xs border border-vels-blue/40 rounded-lg px-3 py-2.5 focus:outline-none focus:border-vels-gold"
             />
             <button 
               type="submit"
@@ -201,7 +201,7 @@ export default function ExamsPage() {
           )}
 
           {results && (
-            <div className="bg-vels-light/40 border border-vels-blue/15 p-6 rounded-2xl mt-4">
+            <div className="bg-vels-light/40 border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] p-6 rounded-2xl mt-4">
               <div className="flex justify-between items-center border-b border-vels-blue/10 pb-4 mb-4">
                 <div>
                   <h3 className="text-sm font-extrabold text-vels-blue">{results.name}</h3>
@@ -216,7 +216,7 @@ export default function ExamsPage() {
               <div className="flex flex-col gap-3">
                 <h4 className="text-[10px] font-bold uppercase tracking-wider text-vels-blue mb-1">Subject Grades</h4>
                 {results.grades.map((g: any, idx: number) => (
-                  <div key={idx} className="bg-white p-3 rounded-xl border border-vels-blue/5 flex justify-between items-center text-xs">
+                  <div key={idx} className="bg-white p-3 rounded-xl border-2 border-b-4 border-r-4 border-vels-blue/40 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] flex justify-between items-center text-xs transition-all duration-300 hover:-translate-y-0.5 hover:shadow-none">
                     <div>
                       <p className="font-bold text-vels-blue">{g.code} - {g.subject}</p>
                       <p className="text-[9px] text-vels-slate mt-0.5">Int: {g.internal}/60 | Ext: {g.external}/40 | Total: {g.total}</p>

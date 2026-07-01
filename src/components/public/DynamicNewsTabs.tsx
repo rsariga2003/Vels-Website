@@ -48,8 +48,8 @@ const DynamicNewsTabs: React.FC<Props> = ({ newsData }) => {
             return (
               <div 
                 key={item.id} 
-                className={`bg-white border rounded-2xl p-5 hover:shadow-md transition-shadow relative ${
-                  item.isImportant ? "border-vels-gold/40 bg-vels-gold/5" : "border-vels-blue/10"
+                className={`bg-white border-2 rounded-2xl p-5 hover:shadow-[0_0_14px_rgba(245,158,11,0.2)] hover:border-vels-gold transition-all duration-300 relative ${
+                  item.isImportant ? "border-vels-gold bg-vels-gold/5" : "border-vels-blue"
                 }`}
               >
                 {item.isImportant && (
@@ -85,7 +85,7 @@ const DynamicNewsTabs: React.FC<Props> = ({ newsData }) => {
             );
           })
         ) : (
-          <div className="text-center py-10 bg-white border border-vels-blue/10 rounded-2xl text-vels-slate text-xs font-semibold">
+          <div className="text-center py-10 bg-white border-2 border-vels-blue hover:border-vels-gold hover:shadow-[0_0_14px_rgba(245,158,11,0.2)] rounded-2xl text-vels-slate text-xs font-semibold transition-all duration-300">
             No updates in this category.
           </div>
         )}

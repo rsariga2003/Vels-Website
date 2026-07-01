@@ -60,7 +60,7 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
         
         {/* Contact Form */}
-        <div className="lg:col-span-2 bg-white p-6 md:p-8 rounded-3xl border border-vels-blue/10 shadow-sm">
+        <div className="lg:col-span-2 bg-white p-6 md:p-8 rounded-3xl border-2 border-vels-blue hover:border-vels-gold hover:shadow-[0_0_16px_rgba(245,158,11,0.2)] shadow-sm transition-all duration-300">
           <h2 className="text-2xl font-bold text-vels-blue font-serif mb-4 flex items-center gap-2">
             <Send className="text-vels-gold" size={24} />
             Send a Message
@@ -181,7 +181,7 @@ export default function ContactPage() {
           </div>
 
           {/* Department Directory */}
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 rounded-3xl border-2 border-vels-blue hover:border-vels-gold hover:shadow-[0_0_14px_rgba(245,158,11,0.2)] shadow-sm transition-all duration-300">
             <h3 className="font-bold text-sm text-vels-blue uppercase tracking-wider mb-4 border-b pb-2 flex items-center gap-1.5">
               <Building size={16} className="text-vels-gold" />
               Department Helplines
@@ -203,7 +203,7 @@ export default function ContactPage() {
 
       {/* Styled Campus Map Box */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
-        <div className="bg-white border border-vels-blue/10 p-6 rounded-3xl shadow-sm">
+        <div className="bg-white border-2 border-vels-blue hover:border-vels-gold hover:shadow-[0_0_16px_rgba(245,158,11,0.2)] p-6 rounded-3xl shadow-sm transition-all duration-300">
           <h3 className="font-serif font-bold text-xl text-vels-blue mb-4">Vels Campus Location</h3>
           
           {/* Mock Map Frame */}

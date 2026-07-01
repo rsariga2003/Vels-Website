@@ -33,7 +33,7 @@ export default function AboutPage() {
         <div className="lg:col-span-2 flex flex-col gap-10">
           
           {/* Vision & Mission */}
-          <div className="bg-white p-8 rounded-2xl border border-vels-blue/10 shadow-sm grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="bg-white p-8 rounded-2xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm grid grid-cols-1 md:grid-cols-2 gap-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <div>
               <div className="flex items-center gap-2 text-vels-gold mb-3">
                 <Compass size={20} />
@@ -62,7 +62,7 @@ export default function AboutPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {leadership.map((l, i) => (
-                <div key={i} className="bg-white border border-vels-blue/10 p-6 rounded-2xl hover:shadow-md transition-shadow">
+                <div key={i} className="bg-white border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] p-6 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
                   <span className="text-[10px] font-bold text-vels-gold uppercase tracking-wider">{l.role}</span>
                   <h4 className="font-bold text-sm text-vels-blue mt-1">{l.name}</h4>
                   <p className="text-vels-slate text-xs mt-3 leading-relaxed italic">
@@ -79,7 +79,7 @@ export default function AboutPage() {
               <History size={22} className="text-vels-gold" />
               University History
             </h2>
-            <div className="relative border-l border-vels-blue/10 pl-6 ml-4 space-y-8">
+            <div className="relative border-l-2 border-vels-blue/50 pl-6 ml-4 space-y-8">
               {milestones.map((m, i) => (
                 <div key={i} className="relative">
                   <div className="absolute -left-[31px] top-1.5 w-4.5 h-4.5 bg-vels-blue rounded-full border-4 border-white flex items-center justify-center"></div>
@@ -96,7 +96,7 @@ export default function AboutPage() {
         <div className="lg:col-span-1 flex flex-col gap-6">
           
           {/* Rankings Card */}
-          <div className="bg-vels-blue text-white p-6 rounded-3xl border border-vels-gold/25 relative overflow-hidden">
+          <div className="bg-vels-blue text-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-gold/70 hover:border-vels-blue hover:shadow-[6px_6px_0_0_#0F172A] relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <div className="absolute -right-10 -bottom-10 w-32 h-32 bg-white/5 rounded-full"></div>
             <h3 className="font-serif font-bold text-xl text-vels-gold mb-4">Accreditations & Honors</h3>
             <ul className="space-y-4">
@@ -125,7 +125,7 @@ export default function AboutPage() {
           </div>
 
           {/* Strategic Plans */}
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10">
+          <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-bold text-sm text-vels-blue uppercase tracking-wider mb-4 border-b pb-2">Strategic Vision 2030</h3>
             <p className="text-vels-slate text-xs leading-relaxed">
               Vels University aims to expand its research hubs into artificial intelligence, aerospace engineering, and nanomedicine, while setting up a fully digital ecosystem incorporating virtual reality learning platforms and remote laboratory simulations.

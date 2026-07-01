@@ -69,7 +69,7 @@ export default function AcademicsPage() {
           
           <div className="flex flex-col gap-6">
             {departments.map((dept, i) => (
-              <div key={i} className="bg-white p-6 md:p-8 rounded-3xl border border-vels-blue/10 shadow-sm">
+              <div key={i} className="bg-white p-6 md:p-8 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
                 <div className="flex justify-between items-start flex-wrap gap-4 border-b border-vels-blue/5 pb-4 mb-4">
                   <div>
                     <h3 className="text-xl font-bold text-vels-blue font-serif">{dept.name}</h3>
@@ -133,7 +133,7 @@ export default function AcademicsPage() {
         <div className="lg:col-span-1 flex flex-col gap-6">
           
           {/* Academic Calendar */}
-          <div className="bg-white p-6 rounded-3xl border border-vels-blue/10 shadow-sm">
+          <div className="bg-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-blue/50 hover:border-vels-gold hover:shadow-[6px_6px_0_0_#F59E0B] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-blue mb-4 flex items-center gap-1.5 border-b pb-2">
               <Calendar className="text-vels-gold" size={18} />
               Academic Calendar 2026
@@ -171,7 +171,7 @@ export default function AcademicsPage() {
           </div>
 
           {/* Quick Links Card */}
-          <div className="bg-vels-blue text-white p-6 rounded-3xl border border-vels-gold/20">
+          <div className="bg-vels-blue text-white p-6 rounded-3xl border-2 border-b-4 border-r-4 border-vels-gold/70 hover:border-vels-blue hover:shadow-[6px_6px_0_0_#0F172A] transition-all duration-300 hover:-translate-y-1 hover:shadow-none">
             <h3 className="font-serif font-bold text-lg text-vels-gold mb-3">Academic Guidelines</h3>
             <p className="text-[11px] text-white/70 leading-relaxed mb-4">
               All academic regulations, syllabus frameworks, and credit system details are structured in alignment with UGC and AICTE model curriculums.
